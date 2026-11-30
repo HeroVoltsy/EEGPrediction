@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/1db09a4ab4fa47ddbee9a4def8121a50/artifacts
+end_time: 1795984493863
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 1db09a4ab4fa47ddbee9a4def8121a50
+run_name: HistGradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795984180079
+status: 3
+tags: []
+user_id: voltsy

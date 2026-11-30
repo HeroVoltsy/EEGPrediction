@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/77dcec3f78f8472f8b3f512a241feab3/artifacts
+end_time: 1795984172537
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 77dcec3f78f8472f8b3f512a241feab3
+run_name: GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978366606
+status: 3
+tags: []
+user_id: voltsy

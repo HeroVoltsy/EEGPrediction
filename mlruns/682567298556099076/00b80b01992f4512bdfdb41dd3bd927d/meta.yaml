@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/00b80b01992f4512bdfdb41dd3bd927d/artifacts
+end_time: 1795978332814
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 00b80b01992f4512bdfdb41dd3bd927d
+run_name: ExtraTrees
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978315878
+status: 3
+tags: []
+user_id: voltsy

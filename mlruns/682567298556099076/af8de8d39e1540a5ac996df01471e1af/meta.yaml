@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/af8de8d39e1540a5ac996df01471e1af/artifacts
+end_time: 1795986026036
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: af8de8d39e1540a5ac996df01471e1af
+run_name: LightGBM
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795985223637
+status: 3
+tags: []
+user_id: voltsy

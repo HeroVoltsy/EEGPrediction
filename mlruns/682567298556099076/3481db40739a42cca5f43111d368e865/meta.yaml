@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/3481db40739a42cca5f43111d368e865/artifacts
+end_time: 1795978288080
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 3481db40739a42cca5f43111d368e865
+run_name: LDA
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978249423
+status: 3
+tags: []
+user_id: voltsy

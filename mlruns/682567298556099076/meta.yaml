@@ -1,0 +1,6 @@
+artifact_location: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076
+creation_time: 1795977906902
+experiment_id: '682567298556099076'
+last_update_time: 1795977906902
+lifecycle_stage: active
+name: Aura_EMG_CrossSubject_Classification

@@ -1,0 +1,34 @@
+{
+    "method": "L2-Regularized Multinomial Logistic Regression",
+    "base_models": [
+        "DecisionTree",
+        "ExtraTrees",
+        "GaussianNB",
+        "GradientBoosting",
+        "HistGradientBoosting",
+        "KNN",
+        "LDA",
+        "LightGBM",
+        "LogisticRegression",
+        "RandomForest",
+        "RidgeClassifier",
+        "SGDClassifier",
+        "SVM_RBF",
+        "XGBoost"
+    ],
+    "classes": [
+        "fist",
+        "open",
+        "pinch",
+        "point",
+        "rest",
+        "thumb-up"
+    ],
+    "meta_train_rows": 2099,
+    "meta_test_rows": 348,
+    "meta_features": 92,
+    "regularization": "L2",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "random_state": 42
+}

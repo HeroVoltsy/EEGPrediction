@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/10cbf6e04cb2401bb389d5a785fda0d0/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 10cbf6e04cb2401bb389d5a785fda0d0
+run_name: CatBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795986032052
+status: 1
+tags: []
+user_id: voltsy

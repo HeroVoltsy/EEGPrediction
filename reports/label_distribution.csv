@@ -1,0 +1,13 @@
+label,label_source,observations
+fist,guided,109276
+open,guided,110852
+pinch,guided,112536
+point,guided,111850
+rest,guided,368350
+thumb-up,guided,112320
+,none,76166
+fist,optical,2422
+open,optical,105824
+pinch,optical,508
+point,optical,230
+thumb-up,optical,620

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/8f09b85d2dc9439a8723647bf4a8efaa/artifacts
+end_time: 1795978313751
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 8f09b85d2dc9439a8723647bf4a8efaa
+run_name: DecisionTree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978296928
+status: 3
+tags: []
+user_id: voltsy

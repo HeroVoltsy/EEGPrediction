@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/ad3a711a84574ad782c7bc84bd836026/artifacts
+end_time: 1795978232483
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: ad3a711a84574ad782c7bc84bd836026
+run_name: SVM_RBF
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978161180
+status: 3
+tags: []
+user_id: voltsy

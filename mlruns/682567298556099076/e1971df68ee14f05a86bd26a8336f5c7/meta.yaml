@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/e1971df68ee14f05a86bd26a8336f5c7/artifacts
+end_time: 1795978152436
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: e1971df68ee14f05a86bd26a8336f5c7
+run_name: RidgeClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978146841
+status: 3
+tags: []
+user_id: voltsy

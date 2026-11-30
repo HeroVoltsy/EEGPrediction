@@ -1,0 +1,13 @@
+duckdb
+pandas
+openpyxl
+pyarrow
+polars
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+mlflow
+jupyterlab

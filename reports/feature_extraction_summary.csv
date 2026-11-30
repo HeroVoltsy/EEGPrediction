@@ -1,0 +1,3 @@
+dataset,actions,features,missing_values,output
+train,2099,1081,0,/home/voltsy/Projects/EEGPrediction/data/processed/train_features.parquet
+test,348,1081,0,/home/voltsy/Projects/EEGPrediction/data/processed/test_features.parquet

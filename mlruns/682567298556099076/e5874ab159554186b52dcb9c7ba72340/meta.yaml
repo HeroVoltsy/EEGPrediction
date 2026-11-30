@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/e5874ab159554186b52dcb9c7ba72340/artifacts
+end_time: 1795978160812
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: e5874ab159554186b52dcb9c7ba72340
+run_name: SGDClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978152772
+status: 3
+tags: []
+user_id: voltsy

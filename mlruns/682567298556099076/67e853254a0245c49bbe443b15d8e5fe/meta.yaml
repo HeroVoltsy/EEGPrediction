@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/67e853254a0245c49bbe443b15d8e5fe/artifacts
+end_time: 1795978366074
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 67e853254a0245c49bbe443b15d8e5fe
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978335356
+status: 3
+tags: []
+user_id: voltsy

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/248214641481897474/55b81a7370df43148e1eb987f554ff79/artifacts
+end_time: 1795974534104
+entry_point_name: ''
+experiment_id: '248214641481897474'
+lifecycle_stage: active
+run_id: 55b81a7370df43148e1eb987f554ff79
+run_name: Stage_05_Signal_Features
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795974533949
+status: 3
+tags: []
+user_id: voltsy

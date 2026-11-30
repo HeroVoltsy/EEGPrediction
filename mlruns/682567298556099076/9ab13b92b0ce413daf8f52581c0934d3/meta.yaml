@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/9ab13b92b0ce413daf8f52581c0934d3/artifacts
+end_time: 1795978296543
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 9ab13b92b0ce413daf8f52581c0934d3
+run_name: GaussianNB
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795978293800
+status: 3
+tags: []
+user_id: voltsy

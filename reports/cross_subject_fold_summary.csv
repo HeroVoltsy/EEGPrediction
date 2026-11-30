@@ -1,0 +1,6 @@
+fold,train_rows,valid_rows,train_participants,valid_participants,valid_macro_f1_baseline
+1,1649,450,22,6,0.125
+2,1650,449,22,6,0.12488393686165274
+3,1649,450,22,6,0.125
+4,1724,375,23,5,0.125
+5,1724,375,23,5,0.125

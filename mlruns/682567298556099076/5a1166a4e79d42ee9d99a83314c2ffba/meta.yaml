@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/EEGPrediction/mlruns/682567298556099076/5a1166a4e79d42ee9d99a83314c2ffba/artifacts
+end_time: 1795985217388
+entry_point_name: ''
+experiment_id: '682567298556099076'
+lifecycle_stage: active
+run_id: 5a1166a4e79d42ee9d99a83314c2ffba
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795984505549
+status: 3
+tags: []
+user_id: voltsy
